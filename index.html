@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog App - SPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Blog Logo" class="site-logo">
+        </div>
+        <ul class="menu">
+            <li><a href="#" id="link-home">Home</a></li>
+            <li><a href="#" id="link-favorites">Favorites <span id="fav-count">(0)</span></a></li>
+        </ul>
+    </header>
+
+    <main id="app-container">
+
+        <section id="home-page" class="page-section show">
+            <h1>Latest Posts</h1>
+            <div id="posts-list" class="grid-container"></div>
+        </section>
+
+        <section id="favorites-page" class="page-section hide">
+            <div class="page-header">
+                <button id="btn-back-fav">Back to Home</button>
+                <h1>My Favorites</h1>
+            </div>
+            <div id="favorites-list" class="grid-container"></div>
+        </section>
+
+        <section id="details-page" class="page-section hide">
+            <div class="page-header">
+                <button id="btn-back-details">Back to Home</button>
+            </div>
+            <div id="post-details-container"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
